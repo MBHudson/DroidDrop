@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Simple placeholder launcher icon: a rounded drop with an upward arrow. -->
+    <path
+        android:fillColor="#1565C0"
+        android:pathData="M54,14 C54,14 22,52 22,70 a32,32 0 0 0 64,0 C86,52 54,14 54,14 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,34 L40,52 h9 v12 h10 V52 h9 Z" />
+</vector>
